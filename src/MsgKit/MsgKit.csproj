@@ -45,7 +45,7 @@
 		</None>
 	</ItemGroup>
 	<ItemGroup>
-	  <PackageReference Include="MimeKit" Version="3.4.1" />
+	  <PackageReference Include="MimeKit" Version="4.7.1" />
 	  <PackageReference Include="OpenMcdf" Version="2.2.1.12" />
 	</ItemGroup>
 
